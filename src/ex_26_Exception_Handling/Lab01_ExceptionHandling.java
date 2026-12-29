@@ -13,5 +13,8 @@ public class Lab01_ExceptionHandling {
         // Checked Exception
         FileInputStream fileInputStream = new FileInputStream("C://testdata.txt");
                           //in MAC there is no C drive, so it will give this exception-->FileNotFoundException
+
+        String name= null;
+        name.trim(); // java.lang.NullPointerException
     }
 }
